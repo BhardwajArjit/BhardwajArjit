@@ -1,136 +1,132 @@
-<body style="background-color:WhiteSmoke;">
-
-<h1 align="center">
-
-नमस्ते! (Namaste!)
-
-</h1>
+<h1 align="center">नमस्ते! (Namaste!) 🙏</h1>
 
 ![Header](./header.png)
 
-<div align = 'center'>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=2.5"/>
-
-</p>
-
+<p align="center">
+  <b><i>Trying to go to bed a little wiser each day.</i></b>
 </p>
 
 <p align="center">
-
-<b>👨‍💻 Tech Enthusiast | ML Passionate | Open Source Contributor | Committed to Problem Solving | Advocate for Research and Innovation in Modern Technology 🚀.</b>
-
+  <a href="https://www.arjitbhardwaj.com"><img src="https://img.shields.io/badge/arjitbhardwaj.com-0071e3?style=for-the-badge&logo=safari&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/arjitbhardwaj/"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:arjit@arjitbhardwaj.com"><img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://arjitbhardwaj.substack.com/"><img src="https://img.shields.io/badge/substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/></a>
+  <a href="https://www.kaggle.com/arjitdsce"><img src="https://img.shields.io/badge/kaggle-%2320BEFF.svg?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
 </p>
 
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
 
-<br> 
-<p align="left"> :star: Looking forward to have a successful professional career as a <b>Machine Learning Engineer</b> <p>
-<p align="left"> :nerd_face: Currently working as a <b>Deep Learning Intern at Indian Space Research Organisation (ISRO)</b> </p>
-<p align="left"> :snowflake: Education: <b>B.E Computer Science and Engineering (Pursuing) at Dayananda Sagar College of Engineering, Bangalore</b> </p>
-<p align="left"> 🚀 Love to talk about <b>Artificial Intelligence, Machine Learning, Deep Learning, Research and Innovation!</b> </p>
-<p align="left"> 💻 Participated in different Open Source Programs as, a <b>Participant</b> </p>
-<p align="left"> In short :beer:, I love to work on new technologies. :heart: </p>
+## 👋 About me
 
-<p align="left"> :sleeping: Fun Fact about me: I listen to Taylor Swift's songs during coding time! </p>
+I believe AI will become as fundamental to society as electricity, not because it replaces human judgment, but because it amplifies it. That belief drives what I build.
+
+- 🚀 **CTO at Bharosa**: building private, auditable financial intelligence for everyone
+- 🛰️ Previously deep learning at **ISRO**, research on autonomous vision at **IIT Hyderabad**
+- 🧠 Interested in **agentic AI, reasoning systems, financial intelligence** and software that reaches millions
+- ✍️ Writing about AI on **[Gradient](https://www.arjitbhardwaj.com/gradient/)** and about money on **[Substack](https://arjitbhardwaj.substack.com/)**
+- 📚 Off the clock: books, movies, music, badminton, and ideas from philosophy, history and space
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
+
+## 💼 Experience
+
+| | Role | What I did |
+|:--|:--|:--|
+| **Bharosa**<br><sub>2025 – Now</sub> | Chief Technology Officer | Lead AI and product for a local-first wealth platform where every insight ships with an evidence pack: **private, auditable, rigorous** |
+| **ISRO**<br><sub>2024 – 25</sub> | Deep Learning Intern | Real-time satellite analysis pipelines inside QGIS, **+89%** processing efficiency |
+| **IIT Hyderabad**<br><sub>2023 – 24</sub> | Research Intern | Causal-attention module for object recognition in fog, rain and low light: **68% → 78.4%** accuracy |
+| **Kharagpur Winter of Code**<br><sub>2023 – 24</sub> | Open Source Contributor | Documented ML analyses for ML-Crate, **88%** classification accuracy |
+| **Lean Angels**<br><sub>2022 – 23</sub> | Data Engineer Intern | Automated ETL pipelines, **−28%** data-processing time |
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
+
+## 🛠️ Projects
+
+| Project | What it does | Highlight |
+|:--|:--|:--:|
+| 🌑 [**Moon Path Plotter**](https://bhardwajarjit.github.io/Route-Planner/) | Plans safe rover routes at the lunar south pole from Chandrayaan-2 imagery, detecting craters with deep learning | **100+ m** safe path |
+| 🛡️ [**Vuln-Eye**](https://drive.google.com/file/d/1lw2dYCSH5cGyDzuRJbbv7SmruGDPjB1A/view) | CodeBERT + LoRA for static Android vulnerability analysis | **−99.2%** memory, 0.79 F1 |
+| 🗄️ [**Ask Your Database**](https://projectm.streamlit.app/) | Plain-English questions to SQL across MySQL and PostgreSQL | **~90%** less manual querying |
+| ✋ [**Gesture Volume Control**](https://drive.google.com/file/d/1hHKu3aPXrbt13jhn16dHzYvtFlcLjdTs/view) | Hand gestures control system volume (OpenCV + MediaPipe) | **95%** accuracy, ~100 ms |
+| 🏙️ [**Semantic Segmentation using ViT**](https://www.kaggle.com/code/arjitdsce/semantic-segmentation-vit) | ViT + UNet on Dubai satellite imagery, six classes | **+10%** accuracy |
+| 🎓 [**Real-time Attendance System**](https://drive.google.com/file/d/16nAHgSE50arorfY6pIQUK60L-YOdeOht/view) | YOLOv5 detection + face recognition marks attendance automatically | **99.38%** accuracy |
 
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=2.5"/>
-
+  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/5462e574-ffc1-4ef8-8451-98bca8e6f154" width="200" height="150" alt="Demo 1">
+  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/e279746b-ee29-4104-b3aa-83bfae62ca55" width="200" height="150" alt="Demo 2">
+  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/e8d1eb64-d4d4-4a63-a102-f9bbe8e32182" width="200" height="150" alt="Demo 3">
+  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/e02a9d68-0d79-4b1e-92bd-bff7978063bf" width="200" height="150" alt="Demo 4">
 </p>
 
-<h2>Testimonials 📝</h2>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
 
-|                                                                                 **Name**                                                                                  | **Thoughts on me!**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|:------------------------------------------:|----------------------------|
-|     [**Abhishek Sharma**](https://www.linkedin.com/in/abhishek-sharma-aa06a9183/) *(KWoC)*     | Arjit has shown exceptional problem-solving skills by resolving two critical issues that significantly improved the functionality of our project. His ability to understand complex problems and implement effective solutions is truly impressive. In addition, he has successfully merged two pull requests, demonstrating their proficiency in version control and collaborative software development. His code was always clean, efficient, and well-documented, making the review and merge process smooth and straightforward. I wholeheartedly recommend Arjit for any team or project looking for a dedicated, skilled, and collaborative open source contributor. His technical skills, coupled with their team spirit and commitment to the project, would be a valuable asset to any project.  |
-|    [**Naveen Kumar K**](https://www.linkedin.com/in/naveen-kumar-k-a035a2129/) *(IIT Hyderabad)*     | I wholeheartedly endorse Mr. Arjit Bhardwaj for his unwavering dedication and exceptional performance during the internship. His rapid learning and proactive adaptability are truly commendable. Arjit consistently embraced tasks with enthusiasm, demonstrating a sincere commitment to excellence. I confidently recommend him for any future endeavors, as his qualities make him an asset to any team or project.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| [**Dr.D.R.Ramesh Babu**](https://www.linkedin.com/in/dr-d-r-ramesh-babu-865b7b1a/) *(DSCE)*  | Arjit is a person who has the clarity about his ambitions. As a mentor and advisor, I have seen the evolution of his thinking process and problem solving skills. He has got a unique ability of focusing on the core skills, that are required to be an excellent data scientist. Moreover, he is a good team player and has got tremendous leadership skills to lead a team of enthusiastic people.                                                                                                                                                                                                                             |
- 
+## 🌱 Open Source
+
+- **[Deep-ML](https://github.com/Open-Deep-ML/DML-OpenProblem/pulls?q=is%3Apr+author%3ABhardwajArjit+is%3Amerged)**, Problem Author: wrote four problems for the open ML problem set (descriptive statistics, Normal, Binomial and Poisson distributions), each with a reference solution and tests
+- **[ML-Crate](https://github.com/abhisheks008/ML-Crate/pulls?q=is%3Apr+author%3ABhardwajArjit+is%3Amerged)**, Contributor: full analysis of Google's Bellabeat capstone, upgraded to **88%** classification accuracy
+
+## 🧪 The Lab
+
+Interactive pages that make personal finance and economics tangible. Try them at **[arjitbhardwaj.com/lab](https://www.arjitbhardwaj.com/lab/)**:
+
+`You Are the RBI` · `Build Your Balance Sheet` · `What Can Your Money Buy?` · `What Happens When the Rupee Falls?` · `Where Did Your Salary Go?` · `The Asset Lab`
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
+
+## ✍️ Writing & Publications
+
+| | |
+|:--|:--|
+| 📝 **[Gradient](https://www.arjitbhardwaj.com/gradient/)** | My AI/CS notes, written the way I wish someone had explained them to me |
+| 💸 **[Substack](https://arjitbhardwaj.substack.com/)** | Personal finance, investing, economics and financial literacy |
+| 📖 **Zero Financial Anxiety** | A book on financial clarity, co-authored with [Sanjay Bhargava](https://www.linkedin.com/in/sanjaybhargava/) (PayPal founding team) |
+| 📄 **[Safe Navigation Routes on the Moon's South Pole from Chandrayaan Images](https://doi.org/10.22214/ijraset.2025.66640)** | Peer-reviewed paper, IJRASET |
+| 📄 **[Deep Learning for Automated E-Waste Sorting and Classification](https://drive.google.com/file/d/1QHahoIKHy83dgujtgcD-LJ_MSChXkfDy/view)** | Paper, Grenze Scientific Society |
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
+
+## 💬 Recommendations
+
+> *"Curious, committed, and capable of big thinking. Arjit is exactly the kind of young leader we need more of."*
+> — **[Sanjay Bhargava](https://www.linkedin.com/in/sanjaybhargava/)**, Founder, Zero Financial Anxiety · PayPal founding team
+
+> *"He has a unique ability to focus on the core skills required to be an excellent data scientist, and the leadership skills to lead a team."*
+> — **[Dr. D. R. Ramesh Babu](https://www.linkedin.com/in/dr-d-r-ramesh-babu-865b7b1a/)**, Vice Principal, Dayananda Sagar College of Engineering
+
+> *"Rapid learning, proactive adaptability, and a sincere commitment to excellence: an asset to any team or project."*
+> — **[Naveen Kumar K](https://www.linkedin.com/in/naveen-kumar-k-a035a2129/)**, Postdoctoral Associate, MBZUAI
+
+> *"His code was always clean, efficient, and well-documented, making the review and merge process smooth."*
+> — **[Abhishek Sharma](https://www.linkedin.com/in/abhishek-sharma-aa06a9183/)**, Product Specialist, Cognizant
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
+
+## 🚀 Tech I work with
 
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=2.5"/>
-
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas"/>
+<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40" height="40" alt="seaborn"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="40" height="40" alt="Jupyter"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" width="40" height="40" alt="R"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
 </p>
 
-<div align="center">
+## 📊 GitHub Stats
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhardwajArjit&theme=dracula&hide_border=true)
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=2.5"/>
-
+  <img src="https://github-readme-stats-mu-dusky.vercel.app/api?username=BhardwajArjit&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats" alt="GitHub Stats"/>
 </p>
 
-![GitHub Stats](https://github-readme-stats-mu-dusky.vercel.app/api?username=BhardwajArjit&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats)
-
-</div>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
 
 <p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=2.5"/>
-
-</p>
-
-## Connect with me
-
-<a href="https://www.linkedin.com/in/arjitbhardwaj/" target="_blank">
-<img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&amp;style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="linkedin" style="margin-bottom: 5px;"/>
-</a>
-<a href = "https://mail.google.com/mail/u/0/?fs=1&to=iamarjitbhardwaj@gmail.com&tf=cm" target = "_blank">
-<img src="https://img.shields.io/badge/gmail-D14836?&amp;style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
-</a>
-<a href="https://www.kaggle.com/arjitdsce" target="_blank">
-<img src="https://img.shields.io/badge/kaggle-%2320BEFF.svg?&amp;style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="kaggle" style="margin-bottom: 5px;"/>
-</a>
-
-
-
-## 💻 OS [🔝](#welcome-badges-4-readmemd-profile)
-
-<img src="https://img.shields.io/badge/windows-0078D6?logo=windows&amp;logoColor=white&amp;style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ubuntu-E95420?logo=ubuntu&amp;logoColor=white&amp;style=for-the-badge"/>
-
-
-## 🚀 Skills [🔝](#welcome-badges-4-readmemd-profile)
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40"/>
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg" width="40" height="40"/>
-
-
-### :heavy_check_mark: Wanted to know more about me, Visit <a href = "https://iamarjitbhardwaj.wixsite.com/arjit-bhardwaj"> <img src="https://img.shields.io/badge/my_website-F4D03F.svg?&amp;style=for-the-badge&amp;logo=website&amp;logoColor=white"/> </a> :100:
-
-
-## 💻 Workspace Spec [🔝](#welcome-badges-4-readmemd-profile)
-
-<img src="https://img.shields.io/badge/amd-Radeon%20RX%205500-%23ED1C24.svg?&amp;style=for-the-badge&amp;logo=amd&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/hp-laptop-0096D6?style=for-the-badge&amp;logo=hp&amp;logoColor=white"/>
-
-<br>
-
-
-## Visitors Count
-
-<img src="https://komarev.com/ghpvc/?username=bhardwajarjit&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="bhardwajarjit" /> 
-
-
-## Examples of my work
-
-<p align="center">
-  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/5462e574-ffc1-4ef8-8451-98bca8e6f154" width="200" height="150" alt="GIF 1">
-  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/e279746b-ee29-4104-b3aa-83bfae62ca55" width="200" height="150" alt="GIF 3">
-  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/e8d1eb64-d4d4-4a63-a102-f9bbe8e32182" width="200" height="150" alt="GIF 2">
-  <img src="https://github.com/BhardwajArjit/BhardwajArjit/assets/109625851/e02a9d68-0d79-4b1e-92bd-bff7978063bf" width="200" height="150" alt="GIF 4">
+  <b>Always happy to connect with people building ambitious technology. Say hi at <a href="https://www.arjitbhardwaj.com">arjitbhardwaj.com</a> ✨</b>
 </p>
