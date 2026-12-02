@@ -1,9 +1,12 @@
 ![Banner](./banner.jpg)
 
 <p align="center">
-  <b><i>Trying to go to bed a little wiser each day.</i></b><br>
-  <a href="https://www.arjitbhardwaj.com">arjitbhardwaj.com</a>
+  <b><i>Trying to go to bed a little wiser each day.</i></b>
 </p>
+
+<h3 align="center">
+  <a href="https://www.arjitbhardwaj.com">🌐 arjitbhardwaj.com →</a>
+</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arjitbhardwaj/"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
