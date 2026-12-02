@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-  <a href="https://www.arjitbhardwaj.com">🌐 arjitbhardwaj.com →</a>
+  <a href="https://www.arjitbhardwaj.com">arjitbhardwaj.com</a>
 </h3>
 
 <p align="center">
