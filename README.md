@@ -33,7 +33,7 @@ I believe AI will become as fundamental to society as electricity, not because i
 
 | Project | What it does |
 |:--|:--|
-| [**Moon Path Plotter**](https://bhardwajarjit.github.io/Route-Planner/) | Plans safe rover routes at the lunar south pole from Chandrayaan-2 imagery, detecting craters with deep learning |
+| [**Moon Path Plotter**](https://bhardwajarjit.github.io/Route-Planner/) | Plans safe rover routes at the lunar south pole from Chandrayaan-2 imagery, detecting craters with deep learning<br><br><a href="https://bhardwajarjit.github.io/Route-Planner/"><img src="./assets/projects/moon-path-plotter.gif" width="420" alt="Moon Path Plotter: orbiting the planned rover route near the lunar south pole"/></a> |
 | [**Vuln-Eye**](https://drive.google.com/file/d/1lw2dYCSH5cGyDzuRJbbv7SmruGDPjB1A/view) | CodeBERT + LoRA for static Android vulnerability analysis |
 | [**Ask Your Database**](https://projectm.streamlit.app/) | Plain-English questions to SQL across MySQL and PostgreSQL |
 | [**Gesture Volume Control**](https://drive.google.com/file/d/1hHKu3aPXrbt13jhn16dHzYvtFlcLjdTs/view) | Hand gestures control system volume (OpenCV + MediaPipe) |
