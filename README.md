@@ -92,7 +92,7 @@ Interactive simulations that make personal finance and economics tangible. Click
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-mu-dusky.vercel.app/api?username=BhardwajArjit&show_icons=true&theme=radical&count_private=true&include_all_commits=true&custom_title=My%20Stats" alt="GitHub Stats"/>
+  <img src="./assets/stats.svg" alt="GitHub Stats"/>
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2.5"/></p>
